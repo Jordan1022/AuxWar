@@ -1,0 +1,8 @@
+# Xcode / macOS
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+# Downloaded clip cache
+clips_cache/
