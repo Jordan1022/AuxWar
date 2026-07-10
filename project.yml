@@ -1,0 +1,56 @@
+name: AuxWar
+options:
+  bundleIdPrefix: com.goodly
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: "27QRB7KP43"
+    SWIFT_VERSION: "5.0"
+targets:
+  AuxWar:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+      - Resources
+    info:
+      path: Resources/Info.plist
+      properties:
+        CFBundleDisplayName: Aux War
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIBackgroundModes:
+          - audio
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.goodly.AuxWar
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+  AuxWarTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - Tests/AuxWarTests
+    dependencies:
+      - target: AuxWar
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.goodly.AuxWarTests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  AuxWar:
+    build:
+      targets:
+        AuxWar: all
+        AuxWarTests: [test]
+    test:
+      targets:
+        - AuxWarTests
