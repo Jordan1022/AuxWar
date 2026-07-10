@@ -7,8 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		05BDB1DE96AE8ACE98734B04 /* GameEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E8A9217770DEA280F1A0EFC /* GameEngine.swift */; };
 		0F84124E6C13F49684DF997B /* NonRepeatingPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FDAA800F9B12AF34E156774 /* NonRepeatingPicker.swift */; };
 		29556C7C89FED4E6ACF94050 /* PreviewResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B8F1F2C8E148399DA41D06B /* PreviewResolver.swift */; };
+		42C369DB27FB2F59BA12099D /* GameEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBFF0FEF3CC6DB5AC79DF01C /* GameEngineTests.swift */; };
 		509DBB843EDAD4A1D8D4AEDB /* Song.swift in Sources */ = {isa = PBXBuildFile; fileRef = 839D83543271EC15A37C65B7 /* Song.swift */; };
 		60FB2E7295672B2A2DEE4E3C /* ClipDownloaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 876316D2C5597E999CEEA5C3 /* ClipDownloaderTests.swift */; };
 		799882FEC7EAA327B5738092 /* SongCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDBF99168874A33BFB441F56 /* SongCatalog.swift */; };
@@ -45,10 +47,12 @@
 		7ED9D8103C2E48C6D0E256AA /* ContentViewPlaceholder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentViewPlaceholder.swift; sourceTree = "<group>"; };
 		839D83543271EC15A37C65B7 /* Song.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Song.swift; sourceTree = "<group>"; };
 		876316D2C5597E999CEEA5C3 /* ClipDownloaderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipDownloaderTests.swift; sourceTree = "<group>"; };
+		9E8A9217770DEA280F1A0EFC /* GameEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngine.swift; sourceTree = "<group>"; };
 		AF291772762E2C33B76CD746 /* ClipDownloader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipDownloader.swift; sourceTree = "<group>"; };
 		BAFBA651131E2B86A207C38A /* SmokeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmokeTests.swift; sourceTree = "<group>"; };
 		CDBF99168874A33BFB441F56 /* SongCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SongCatalog.swift; sourceTree = "<group>"; };
 		D2093DEF9A538F9B31811BF1 /* PreviewResolverTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewResolverTests.swift; sourceTree = "<group>"; };
+		FBFF0FEF3CC6DB5AC79DF01C /* GameEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngineTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -64,6 +68,7 @@
 			isa = PBXGroup;
 			children = (
 				876316D2C5597E999CEEA5C3 /* ClipDownloaderTests.swift */,
+				FBFF0FEF3CC6DB5AC79DF01C /* GameEngineTests.swift */,
 				183EC529993F8684D35F0831 /* NonRepeatingPickerTests.swift */,
 				D2093DEF9A538F9B31811BF1 /* PreviewResolverTests.swift */,
 				BAFBA651131E2B86A207C38A /* SmokeTests.swift */,
@@ -78,6 +83,7 @@
 				17699C041F7BFF9CBA20B8D5 /* AuxWarApp.swift */,
 				AF291772762E2C33B76CD746 /* ClipDownloader.swift */,
 				7ED9D8103C2E48C6D0E256AA /* ContentViewPlaceholder.swift */,
+				9E8A9217770DEA280F1A0EFC /* GameEngine.swift */,
 				02A78D13CB913DE21196DB5E /* HostVoice.swift */,
 				0FDAA800F9B12AF34E156774 /* NonRepeatingPicker.swift */,
 				6B8F1F2C8E148399DA41D06B /* PreviewResolver.swift */,
@@ -198,6 +204,7 @@
 				B20902F220DF4CBA799B1B03 /* AuxWarApp.swift in Sources */,
 				7B975670A83DC645FDBD3AD1 /* ClipDownloader.swift in Sources */,
 				7A90ACC4D33276F10062EB8A /* ContentViewPlaceholder.swift in Sources */,
+				05BDB1DE96AE8ACE98734B04 /* GameEngine.swift in Sources */,
 				B799AEE2447A74CA9F3CDCD1 /* HostVoice.swift in Sources */,
 				0F84124E6C13F49684DF997B /* NonRepeatingPicker.swift in Sources */,
 				29556C7C89FED4E6ACF94050 /* PreviewResolver.swift in Sources */,
@@ -211,6 +218,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				60FB2E7295672B2A2DEE4E3C /* ClipDownloaderTests.swift in Sources */,
+				42C369DB27FB2F59BA12099D /* GameEngineTests.swift in Sources */,
 				F23449E0963698349AB50B52 /* NonRepeatingPickerTests.swift in Sources */,
 				CC9D42977D18A83A0A75E231 /* PreviewResolverTests.swift in Sources */,
 				9707CD768B359550C0D90968 /* SmokeTests.swift in Sources */,
