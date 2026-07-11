@@ -23,6 +23,7 @@
 		B20902F220DF4CBA799B1B03 /* AuxWarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17699C041F7BFF9CBA20B8D5 /* AuxWarApp.swift */; };
 		B799AEE2447A74CA9F3CDCD1 /* HostVoice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02A78D13CB913DE21196DB5E /* HostVoice.swift */; };
 		CC9D42977D18A83A0A75E231 /* PreviewResolverTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2093DEF9A538F9B31811BF1 /* PreviewResolverTests.swift */; };
+		CE4CAA7AFC3D7085C49C283A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9DF75843A2A2C36A43EF47AA /* Assets.xcassets */; };
 		D58DEE5C256328242D5707D6 /* GameCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D963970F31C34C91D4DF0BD /* GameCoordinator.swift */; };
 		DD9E1180C66660FA9039CA9B /* ChampionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A4FE544A1E9610EBF9AE4F1 /* ChampionView.swift */; };
 		F23449E0963698349AB50B52 /* NonRepeatingPickerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 183EC529993F8684D35F0831 /* NonRepeatingPickerTests.swift */; };
@@ -53,6 +54,7 @@
 		726D859033B9E25017C97D87 /* AuxWarTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AuxWarTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		839D83543271EC15A37C65B7 /* Song.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Song.swift; sourceTree = "<group>"; };
 		876316D2C5597E999CEEA5C3 /* ClipDownloaderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipDownloaderTests.swift; sourceTree = "<group>"; };
+		9DF75843A2A2C36A43EF47AA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		9E64C2217E18FE79358835E1 /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
 		9E8A9217770DEA280F1A0EFC /* GameEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameEngine.swift; sourceTree = "<group>"; };
 		AF291772762E2C33B76CD746 /* ClipDownloader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipDownloader.swift; sourceTree = "<group>"; };
@@ -118,6 +120,7 @@
 		D74C410AA7A29A62E165DDD9 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
+				9DF75843A2A2C36A43EF47AA /* Assets.xcassets */,
 				59BB38BD5E40DF1816CC5E31 /* Info.plist */,
 			);
 			path = Resources;
@@ -140,6 +143,7 @@
 			buildConfigurationList = 0728FBA216870787EA51268A /* Build configuration list for PBXNativeTarget "AuxWar" */;
 			buildPhases = (
 				73A14DAF8C3230101B6C4894 /* Sources */,
+				3F27D5B3B4384F01034D2D4B /* Resources */,
 			);
 			buildRules = (
 			);
@@ -207,6 +211,17 @@
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3F27D5B3B4384F01034D2D4B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE4CAA7AFC3D7085C49C283A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		73A14DAF8C3230101B6C4894 /* Sources */ = {
